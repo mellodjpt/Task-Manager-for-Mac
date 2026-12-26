@@ -12,7 +12,7 @@
 
 ![Performance tab](docs/screenshots/performance.png)
 
-*The app in Portuguese. Process names are blurred for privacy.*
+*Process names are blurred for privacy.*
 
 ## About
 
